@@ -1,0 +1,214 @@
+Saya sudah mendapatkan data jamaah yang sudah bayar :
+Bapak Darwin (KB-02) :
+tanggal 19 April 2026 10.000
+tanggal 26 April 2026 10.000
+tanggal 3 Mei 2026 10.000
+tanggal 10 Mei 2026 10.000
+tanggal 17 Mei 2026 10.000
+
+Bapak Djalaludin (KK-26) :
+tanggal 26 April 2026 40.000
+
+Bapak Hanafi (KA-21) :
+tanggal 19 April 2026 10.000
+tanggal 26 April 2026 20.000
+tanggal 10 Mei 2026 10.000
+tanggal 17 Mei 2026 10.000
+
+Bapak Imam Thurmudzi (KQ-11) :
+tanggal 10 Mei 2026 50.000
+tanggal 17 Mei 2026 10.000
+
+Bapak Miftah (KA-17) :
+tanggal 3 Mei 2026 10.000
+tanggal 10 Mei 2026 10.000
+tanggal 17 Mei 2026 10.000
+
+Bapak Eko P. (KN-04):
+tanggal 26 April 2026 20.000
+tanggal 3 Mei 2026 10.000
+tanggal 17 Mei 2026 20.000
+
+Bapak Muchoir Zain (KE-15) :
+tanggal 19 April 2026 10.000
+tanggal 26 April 2026 10.000
+tanggal 3 Mei 2026 10.000
+tanggal 10 Mei 2026 10.000
+tanggal 17 Mei 2026 10.000
+
+Bapak Suparlan (II-39) :
+tanggal 19 April 2026 10.000
+tanggal 26 April 2026 10.000
+tanggal 3 Mei 2026 10.000
+tanggal 10 Mei 2026 10.000
+tanggal 17 Mei 2026 10.000
+
+Bapak Surya (KD-02) :
+tanggal 26 April 2026 30.000
+tanggal 10 Mei 2026 20.000
+
+Bapak Sugianto (KI-19) :
+tanggal 19 April 2026 20.000
+tanggal 26 April 2026 10.000
+tanggal 10 Mei 2026 20.000
+tanggal 17 Mei 2026 10.000
+
+Bapak Miftahul Waris (DF-15) :
+tanggal 19 April 2026 10.000
+tanggal 26 April 2026 10.000
+tanggal 3 Mei 2026 20.000
+tanggal 17 Mei 2026 10.000
+
+Bapak Tjipto Utomo (KK-01) :
+tanggal 19 April 2026 10.000
+tanggal 10 Mei 2026 50.000
+
+Bapak H.M. Sarosa (KB-05) :
+tanggal 19 April 2026 50.000
+tanggal 10 Mei 2026 20.000
+
+Bapak Nuri Suba'di (I-25) :
+tanggal 26 April 2026 10.000
+tanggal 3 Mei 2026 20.000
+tanggal 10 Mei 2026 10.000
+tanggal 17 Mei 2026 10.000
+
+Bapak Ali Musyafak (KE-03) :
+tanggal 26 April 2026 50.000
+
+Bapak Herman (FB-23) :
+tanggal 3 Mei 2026 30.000
+tanggal 10 Mei 2026 10.000
+
+Abah Imam Mochtar (KP-22) :
+tanggal 26 April 2026 10.000
+tanggal 10 Mei 2026 10.000
+tanggal 17 Mei 2026 10.000
+
+Bapak Saji (DG-30) :
+tanggal 19 April 2026 10.000
+tanggal 26 April 2026 10.000
+tanggal 3 Mei 2026 10.000
+tanggal 10 Mei 2026 10.000
+tanggal 17 Mei 2026 20.000
+
+Bapak Subari (CA-35) :
+tanggal 19 April 2026 20.000
+tanggal 26 April 2026 10.000
+tanggal 17 Mei 2026 30.000
+
+Bapak Imam Saukani (KF-04) :
+tanggal 19 April 2026 10.000
+tanggal 3 Mei 2026 10.000
+tanggal 10 Mei 2026 10.000
+tanggal 17 Mei 2026 20.000
+
+Bapak Yusron (IC-21) :
+tanggal 19 April 2026 10.000
+tanggal 3 Mei 2026 20.000
+tanggal 17 Mei 2026 30.000
+
+Bapak Andi Batik (KE-05) :
+tanggal 19 April 2026 10.000
+tanggal 26 April 2026 10.000
+tanggal 10 Mei 2026 20.000
+tanggal 17 Mei 2026 10.000
+
+Bapak Suroso (KB-33) :
+tanggal 19 April 2026 10.000
+tanggal 26 April 2026 10.000
+tanggal 17 Mei 2026 30.000
+
+Bapak Imam Hefni (ID-17) :
+tanggal 19 April 2026 10.000
+tanggal 26 April 2026 10.000
+tanggal 3 Mei 2026 10.000
+tanggal 10 Mei 2026 10.000
+tanggal 17 Mei 2026 10.000
+
+Bapak Joko (DF-13):
+tanggal 19 April 2026 10.000
+tanggal 26 April 2026 10.000
+tanggal 3 Mei 2026 10.000
+tanggal 10 Mei 2026 10.000
+
+Bapak Sutarjo (KF-01) :
+tanggal 19 April 2026 10.000
+tanggal 26 April 2026 10.000
+tanggal 3 Mei 2026 10.000
+tanggal 10 Mei 2026 10.000
+tanggal 17 Mei 2026 10.000
+
+Bapak Andafit/ Dani (KA-15) :
+tanggal 19 April 2026 10.000
+tanggal 26 April 2026 10.000
+tanggal 3 Mei 2026 10.000
+tanggal 10 Mei 2026 20.000
+tanggal 17 Mei 2026 20.000
+
+Bapak Dedik (KB-30) :
+tanggal 3 Mei 2026 30.000
+tanggal 10 Mei 2026 10.000
+
+Bapak Sumaryono (FA-15) :
+tanggal 10 Mei 2026 50.000
+tanggal 17 Mei 2026 10.000
+
+Bapak Ferry (L-25) :
+tanggal 26 April 2026 10.000
+tanggal 3 Mei 2026 10.000
+tanggal 10 Mei 2026 10.000
+
+Bapak Suwono (KA-11) :
+tanggal 19 April 2026 30.000
+tanggal 26 April 2026 10.000
+tanggal 10 Mei 2026 20.000
+tanggal 17 Mei 2026 10.000
+
+Bapak Iman (L-5) :
+tanggal 19 April 2026 10.000
+tanggal 26 April 2026 10.000
+tanggal 3 Mei 2026 10.000
+tanggal 10 Mei 2026 10.000
+tanggal 17 Mei 2026 10.000
+
+Bapak Sugeng (FH-19) :
+tanggal 26 April 2026 10.000
+tanggal 3 Mei 2026 10.000
+tanggal 10 Mei 2026 10.000
+tanggal 17 Mei 2026 10.000
+
+Bapak Nuryanto (KB-03) : 
+tanggal 19 April 2026 15.000
+tanggal 10 Mei 2026 20.000
+tanggal 17 Mei 2026 15.000
+
+Bapak Sutojo (OE-05) :
+tanggal 10 Mei 2026 20.000
+
+Bapak Pandu (HN-27) :
+tanggal 19 April 2026 100.000
+tanggal 26 April 2026 100.000
+
+Bapak Hery Irianto (A-58) :
+tanggal 26 April 2026 10.000
+tanggal 3 Mei 2026 10.000
+tanggal 17 Mei 2026 20.000
+
+Bapak Sulthon M. (BA-16a) :
+tanggal 26 April 2026 10.000
+tanggal 3 Mei 2026 10.000
+tanggal 10 Mei 2026 10.000
+tanggal 17 Mei 2026 10.000 
+
+Bapak Agus Heri W. (FG-05) :
+tanggal 3 Mei 2026 10.000
+tanggal 17 Mei 2026 50.000
+
+Bapak Dedi (FH-27) :
+tanggal 19 April 2026 20.000
+tanggal 26 April 2026 10.000
+tanggal 10 Mei 2026 10.000
+
+Bapak Mahmud Rifangi (A12-2) :
+tanggal 3 Mei 2026 50.000
